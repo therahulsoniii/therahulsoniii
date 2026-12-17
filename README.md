@@ -16,4 +16,4 @@ Closing a path can remove options, but it can’t create a shorter walk. If the 
 
 On a sample network of 10 landmarks and 14 paths, the planner needed a fresh search in **186 of 1,260** single-closure scenarios. The [benchmark](https://github.com/therahulsoniii/lpu-campus-route-planner/blob/main/benchmark.py) checks every result against a full search.
 
-[Portfolio source](https://github.com/therahulsoniii/My_Portfolio) · [Android label scanner](https://github.com/therahulsoniii/prodscanner) · [WeBlock focus timer](https://github.com/therahulsoniii/webblocker)
+[Portfolio source](https://github.com/therahulsoniii/My_Portfolio)
